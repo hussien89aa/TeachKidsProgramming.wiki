@@ -4,7 +4,7 @@
 Kids programming
 
 by: Hussein Al Rubaye
-
+Game URL:"Play Game Online":http://kids.alruabye.net
 
 Introduction and Goals:
  	Our goal is to build ipad game for kids to help them learning programming and grow their problem solving skills using math in programming. By using this way, we could inspire kids to start learning programming, by using  the things that they familiar with and love to work with, we believe that the math is the better way to learn kids programming, so we decided to come to the kids from that direction. We decided to make the game from four levels to helps kids learning programming step by step. See Figure 1.
