@@ -3,12 +3,7 @@
  
 Kids programming
 
-Hussein Al Rubaye
-
-
-
-
-
+by: Hussein Al Rubaye
 
 
 Introduction and Goals:
@@ -46,15 +41,21 @@ Methodology:
 Figure 4
 As we see  in Figure 4, we Display only Blockly tools that could used to solve the problem,. To build this tool we wrote this blockly Code in Figure 5
 XML Blockly ToolBox
+ 
  <xml id="toolbox" style="display: none">
       <block type="math_number"></block>
+
       <block type="math_arithmetic"></block>
+
+
       <block type="variables_set" inline="true" x="20" y="20">
       <field name="VAR">a</field>
       </block>
+
        <block type="variables_get" inline="true" x="20" y="20">
        <field name="VAR">a</field>
        </block>
+        
         <block type="text_print" inline="false">
               <value name="TEXT">
                 <block  type="variables_get">
@@ -62,7 +63,9 @@ XML Blockly ToolBox
                 </block>
               </value>
         </block>  
+     
   </xml>
+ 
 Figure 5
 	For every level we followed same strategy to build level requirements. We generate python code from the blocks using Blockly library, then we validated the  player results  for solve the problem with the results that we have it.  If it correct we move him to next level  otherwise we ask for next try. In addition, In Balloons Game level, we used JQuery in addition to HTML,CSS,Javascript, to move the objects. We first generate the code from the blocks then we used that code to move the irow and balloons, if the kids hit the balloon he will gain more score otherwise he lose the score.
 Finally, we develop ios app to view game web content in their tablet, to allow kids to play the game in their tablet without writing URL. We Cached the game to  kids tablet for next time, when he want play the game it already loaded in his tablet. We used only UIWebView to display the  game  from web portal direct in  Kids device.
