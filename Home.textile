@@ -1,0 +1,87 @@
+
+
+ 
+Kids programming
+
+Hussein Al Rubaye
+
+
+
+
+
+
+
+Introduction and Goals:
+ 	Our goal is to build ipad game for kids to help them learning programming and grow their problem solving skills using math in programming. By using this way, we could inspire kids to start learning programming, by using  the things that they familiar with and love to work with, we believe that the math is the better way to learn kids programming, so we decided to come to the kids from that direction. We decided to make the game from four levels to helps kids learning programming step by step. See Figure 1.
+
+!http://kids.alruabye.net/gitimage/kids1.png!
+Figure 1
+
+First level:  This level for teach kids math operations. For example, ask  kids to write program to solve simple math equations. The goal from this level is to helps kids to publish their math work to real live programming and helps them to understand  the programming from math perspective, and understand the math operation and priorities in the programming environments. We tried to be simple and using math equation from their study  (ex: Find  z=a*b+c where a=5, b=15,c=5 ). And ask student to write program to solve it.  We find that this level is very helpful for kids to see how the programming is very related to their math study. Second level:  This level for teach the kids logic operations and how they could  solve problem that  have number of conditions (ex:Find  z=(a NOT between 1 and 100) where a=?).  This level is helpful for kids to understand the logic in programming environments, because learning logic is very important for everyone want to start programming because everything in the computer is logic. Third level:  This level is for problem solving, in this level we ask student to solve  series math equations using blocks, they have to execute their  math and logic skills for first to level in this level to solve the problems. See Figure 2.
+
+!http://kids.alruabye.net/gitimage/kids3.png!
+Figure 2
+Fourth level:  This level  for play Balloons game. In every time the player will see the balloons in different place, and he have to write the code for hit that balloon. The player have to estimate the angle and shoot the irow using blocks. In every try, when he shoot the balloons if he hit, he will see his shooting skills will increase. Otherwise his shooting skills will decrease. The purpose from this level is enjoying and  tell the kids that you good do nice things with programming not only boring things. see Figure 3. 
+
+!http://kids.alruabye.net/gitimage/kids2.png!
+Figure 3
+
+Having this four levels, we could teach kids programming step by step. It really important for everyone who want to program to start in this way. 
+
+What we have learned so far:
+
+Blockley open source: We used this library to build  specific ( drag/drop) tools for kids to help them  to use it for solving the problems without caring about syntax error and hard coding.
+Closure Templates: we used this library to build Dynamic HTML content that generate by code which help to reduce the size of the page, and it is part of requirements to work with google blockly.
+Objective- C: We learned Objective -C to build ios app for kids to play the game locally using their ipad.
+Jquery: we used Jquery in balloon game to add  animations and move objections over the sense.
+CSS,HTML, Bootstrap: Build web portal for the game from number of pages for every level, and make the game  mobile responsive using Bootstrap. And could be played using direct web URL.  Play game link.
+JavaScript: Manage the client side for the app, and manage app backend operation that have to be done between  interface and google Blockly.
+
+
+
+Methodology:
+	To build this app. We first start implement HTML web pages by developing  one page for every game level with JavaScript file manage this web page and one file for game data. In order to use Google Blockly  in our code we added google Blockly open source files to our project and utilize it to match our works. First we Designed web page that have the functions that we want to do in every level, then we added Blockly ToolBox allow Kids to place block on programming area to solve the problem. For every level we used different blockly ToolBox that match level requirements. For example; in math level we only added the Blockly tools that  could be used to solve math problems, and we ignored other tools to make it easy for kids to understand the tools require to solve the problem.
+
+!http://kids.alruabye.net/gitimage/kids4.png!
+Figure 4
+As we see  in Figure 4, we Display only Blockly tools that could used to solve the problem,. To build this tool we wrote this blockly Code in Figure 5
+XML Blockly ToolBox
+ <xml id="toolbox" style="display: none">
+      <block type="math_number"></block>
+      <block type="math_arithmetic"></block>
+      <block type="variables_set" inline="true" x="20" y="20">
+      <field name="VAR">a</field>
+      </block>
+       <block type="variables_get" inline="true" x="20" y="20">
+       <field name="VAR">a</field>
+       </block>
+        <block type="text_print" inline="false">
+              <value name="TEXT">
+                <block  type="variables_get">
+                  <field name="VAR">z</field>
+                </block>
+              </value>
+        </block>  
+  </xml>
+Figure 5
+	For every level we followed same strategy to build level requirements. We generate python code from the blocks using Blockly library, then we validated the  player results  for solve the problem with the results that we have it.  If it correct we move him to next level  otherwise we ask for next try. In addition, In Balloons Game level, we used JQuery in addition to HTML,CSS,Javascript, to move the objects. We first generate the code from the blocks then we used that code to move the irow and balloons, if the kids hit the balloon he will gain more score otherwise he lose the score.
+Finally, we develop ios app to view game web content in their tablet, to allow kids to play the game in their tablet without writing URL. We Cached the game to  kids tablet for next time, when he want play the game it already loaded in his tablet. We used only UIWebView to display the  game  from web portal direct in  Kids device.
+
+
+Conclusion:
+
+This tool is excellent for teaching kids programming, because it used  math way to motivate kids to start programming. Also it used steps by step learning, by moving the kids from one question to another, one question have different idea and depend on previous one. We build the game in very easy way that any kids  within age (9-11) year could play the game without any support from his family.
+
+
+
+
+
+
+
+
+
+References:
+* 1- Tsukamoto, H., Takemura, Y., Nagumo, H., Ikeda, I., Monden, A., & Matsumoto, K. I. (2015, October). Programming education for primary school children using a textual programming language. In Frontiers in Education Conference (FIE), 2015. 32614 2015. IEEE (pp. 1-7). IEEE.
+* 2- Xiajian, C., Danli, W., & Hongan, W. (2011, June). Design and implementation of a graphical programming tool for children. In Computer Science and Automation Engineering (CSAE), 2011 IEEE International Conference on (Vol. 4, pp. 572-576). IEEE.
+* 3- Sapounidis, T., & Demetriadis, S. (2012, July). Exploring children preferences regarding tangible and graphical tools for introductory programming: evaluating the PROTEAS kit. In Advanced Learning Technologies (ICALT), 2012 IEEE 12th International Conference on (pp. 316-320). IEEE.
+* 4- Iwata, M., Fujie, Y., Tano, S. I., & Hashiyama, T. (2006, July). Implementation and Evaluation of Programming Environment using Real Objects for Children. In Tenth International Conference on Information Visualisation (IV'06).
