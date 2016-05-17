@@ -25,12 +25,12 @@ Having this four levels, we could teach kids programming step by step. It really
 
 What we have learned so far:
 
-Blockley open source: We used this library to build  specific ( drag/drop) tools for kids to help them  to use it for solving the problems without caring about syntax error and hard coding.
-Closure Templates: we used this library to build Dynamic HTML content that generate by code which help to reduce the size of the page, and it is part of requirements to work with google blockly.
-Objective- C: We learned Objective -C to build ios app for kids to play the game locally using their ipad.
-Jquery: we used Jquery in balloon game to add  animations and move objections over the sense.
-CSS,HTML, Bootstrap: Build web portal for the game from number of pages for every level, and make the game  mobile responsive using Bootstrap. And could be played using direct web URL.  Play game link.
-JavaScript: Manage the client side for the app, and manage app backend operation that have to be done between  interface and google Blockly.
+* Blockley open source: We used this library to build  specific ( drag/drop) tools for kids to help them  to use it for solving the problems without caring about syntax error and hard coding.
+* Closure Templates: we used this library to build Dynamic HTML content that generate by code which help to reduce the size of the page, and it is part of requirements to work with google blockly.
+* Objective- C: We learned Objective -C to build ios app for kids to play the game locally using their ipad.
+* Jquery: we used Jquery in balloon game to add  animations and move objections over the sense.
+* CSS,HTML, Bootstrap: Build web portal for the game from number of pages for every level, and make the game  mobile responsive using Bootstrap. And could be played using direct web URL.  Play game link.
+* JavaScript: Manage the client side for the app, and manage app backend operation that have to be done between  interface and google Blockly.
 
 
 
